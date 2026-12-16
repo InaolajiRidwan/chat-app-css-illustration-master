@@ -1,0 +1,333 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+:root {
+  --purple-300: hsl(276, 100%, 81%);
+  --purple-600: hsl(276, 55%, 52%);
+  --purple-950: hsl(271, 36%, 24%);
+  --purple-gradient-500: hsl(264, 100%, 61%);
+  --pink-gradient: hsl(293, 100%, 63%);
+  --gray-500: hsl(270, 7%, 64%);
+  --gray-300: hsl(206, 6%, 79%);
+
+  --sec-white: hsl(0, 100%, 100%);
+  --sec-gray-100: hsl(270, 20%, 96%);
+  --sec-purple-950: hsl(271, 36%, 24%);
+  --sec-pink-400: hsl(289, 100%, 72%);
+}
+
+body {
+  background-color: var(--sec-white);
+  font-family: Arial, sans-serif;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 10rem;
+  min-height: 100vh;
+  padding: 5rem 10rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.background-shape {
+  position: absolute;
+  top: -15rem;
+  left: -12rem;
+  width: 45%;
+  height: 85rem;
+  background: linear-gradient(
+    to bottom,
+    var(--pink-gradient),
+    var(--purple-gradient-500)
+  );
+  border-bottom-left-radius: 50%;
+  border-bottom-right-radius: 50%;
+  z-index: -1;
+}
+
+.background-shape2 {
+  position: absolute;
+  right: -20rem;
+  top: 10rem;
+  width: 30%;
+  height: 85rem;
+  background: var(--sec-gray-100);
+  border-top-left-radius: 50%;
+  border-top-right-radius: 50%;
+  z-index: -1;
+}
+
+.phone {
+  width: 100%;
+  max-width: 30rem;
+  background-color: var(--sec-white);
+  border: 1rem solid var(--sec-white);
+  border-radius: 3rem;
+  box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  justify-self: end;
+  z-index: 1;
+}
+
+.phone-header {
+  background: linear-gradient(
+    to right,
+    var(--purple-gradient-500),
+    var(--pink-gradient)
+  );
+  padding: 1rem 1.5rem 1.5rem;
+  border-radius: 2rem 2rem 0.5rem 0.5rem;
+}
+
+.phone-notch {
+  width: 12rem;
+  height: 2rem;
+  background-color: var(--sec-white);
+  border-radius: 0 0 1.5rem 1.5rem;
+  margin: -1rem auto 1.5rem;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--sec-white);
+}
+
+.profile img {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  border: 0.15rem solid var(--sec-white);
+  object-fit: cover;
+}
+
+.back-arrow {
+  font-size: 2.5rem;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-info h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.profile-info p {
+  color: var(--purple-300);
+  font-size: 0.9rem;
+}
+
+.menu-dots {
+  font-size: 2rem;
+}
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem 1rem;
+  background-color: var(--sec-gray-100);
+}
+
+.message {
+  width: fit-content;
+  max-width: 75%;
+  padding: 0.9rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  border-radius: 1rem;
+}
+
+.received {
+  background-color: hsl(276, 100%, 95%);
+  color: var(--purple-600);
+  border-bottom-left-radius: 0.3rem;
+}
+
+.sent {
+  align-self: flex-end;
+  background-color: var(--sec-white);
+  color: var(--gray-500);
+  border-bottom-right-radius: 0.3rem;
+}
+
+.dog-images {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+.dog-images img {
+  width: 5rem;
+  height: 5rem;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+.walk-option {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 85%;
+  padding: 1.2rem;
+  color: var(--sec-white);
+  background: linear-gradient(
+    to right,
+    var(--pink-gradient),
+    var(--purple-gradient-500)
+  );
+  border-radius: 1rem;
+  border-bottom-left-radius: 0.3rem;
+}
+
+.walk-option p {
+  font-size: 1rem;
+  flex: 1;
+}
+
+.walk-option strong {
+  font-size: 1.5rem;
+}
+
+.radio {
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 0.1rem solid var(--purple-300);
+  border-radius: 50%;
+}
+
+.message-input {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--sec-white);
+  padding: 0.5rem 0.7rem 0.5rem 1.5rem;
+  border-radius: 3rem;
+  margin-top: 0.5rem;
+}
+
+.message-input span {
+  font-size: 1rem;
+  color: var(--gray-300);
+}
+
+.message-input button {
+  width: 3rem;
+  height: 3rem;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--purple-950);
+  color: var(--sec-white);
+  font-size: 2.5rem;
+  cursor: pointer;
+}
+
+.intro {
+  max-width: 45rem;
+  z-index: 1;
+}
+
+.intro h1 {
+  color: var(--purple-950);
+  font-size: clamp(2.8rem, 4vw, 4rem);
+  margin-bottom: 2rem;
+}
+
+.intro p {
+  color: var(--gray-500);
+  font-size: 1.6rem;
+  line-height: 1.8;
+}
+
+.attribution {
+  text-align: center;
+  font-size: 1.4rem;
+  padding: 2rem;
+  color: var(--gray-500);
+}
+
+.attribution a {
+  color: var(--purple-600);
+}
+
+@media (max-width: 76.8rem) {
+  main {
+    gap: 5rem;
+    padding: 5rem;
+  }
+
+  .background-shape {
+    width: 50%;
+    left: -15rem;
+  }
+
+  .background-shape2 {
+    width: 50%;
+    right: -15rem;
+  }
+}
+
+@media (max-width: 47.5rem) {
+  main {
+    grid-template-columns: 1fr;
+    gap: 5rem;
+    padding: 5rem 2.5rem;
+  }
+
+  .background-shape {
+    top: -25rem;
+    left: -20rem;
+    width: 90%;
+    height: 65rem;
+  }
+
+  .background-shape2 {
+    top: auto;
+    bottom: -25rem;
+    right: -20rem;
+    width: 90%;
+    height: 65rem;
+  }
+
+  .phone {
+    justify-self: center;
+  }
+
+  .intro {
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .intro h1 {
+    font-size: 3rem;
+  }
+
+  .intro p {
+    font-size: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
